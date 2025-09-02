@@ -59,6 +59,14 @@ FULLSTACK JS - NODE - PHP - C|Compiling<br>
 
 > 🛈 These are the folders projects list with all public repository and code inside
 
+
+
+<a href="https://github.com/intotheglitched/alternative-software-licenses" target="_blank">
+    <img src="https://raw.githubusercontent.com/intotheglitched/alternative-software-licenses/refs/heads/main/images/privacy-policy.png" size="50" height="50" width="50" align="left">
+    <b>OPEN REPO : Open ethical licenses resources for software distribution</b><br>
+   for the  Open-Public and in contrast with Scraping/Unauthorized data collection/AI machines
+</a>
+<br><br>
 <a href="https://github.com/js-collection" target="_blank">
     <img src="https://avatars.githubusercontent.com/u/109235940?s=200&v=4" size="50" height="50" width="50" align="left">
     <b>JS-COLLECTION : A javascript resources and techniques collection</b><br>
