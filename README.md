@@ -19,8 +19,8 @@ FULLSTACK JS - NODE - PHP - C|Compiling<br>
 > BIO:
 > 👋 Hello World! I’m Alberto, aka @berto-dev </b><br>
 > 56K Generation. I'm started with tapes in commodore 64 (floppies was rare), now <wbr>I make modern designs and software structures, line by line and code by code. I am "An ex creative passed to darkside of force... the hard codes"
-
-<a href="https://github.com/berto-dev/"> ![](https://img.shields.io/badge/Website_profile-open_🡥-informational?style=flat-square&logo=google&logoColor=white&color=3f3e3d) </a> <a href="https://www.instagram.com/intotheglitched/"> ![](https://img.shields.io/badge/Instagram_profile-open_🡥-informational?style=flat-square&logo=instagram&logoColor=white&color=3f3e3d) </a> <a href="https://github.com/berto-dev/"> ![](https://img.shields.io/badge/github_profile-open_🡥-informational?style=flat-square&logo=github&logoColor=white&color=3f3e3d) </a> <a href="https://www.linkedin.com/in/berto-dev/"> ![](https://img.shields.io/badge/Linkedin_profile-open_🡥-informational?style=flat-square&logo=linkedin&logoColor=white&color=3f3e3d) </a> 
+<!--
+<a href="https://github.com/berto-dev/"> ![](https://img.shields.io/badge/Website_profile-open_🡥-informational?style=flat-square&logo=google&logoColor=white&color=3f3e3d) </a> <a href="https://www.instagram.com/intotheglitched/"> ![](https://img.shields.io/badge/Instagram_profile-open_🡥-informational?style=flat-square&logo=instagram&logoColor=white&color=3f3e3d) </a> <a href="https://github.com/berto-dev/"> ![](https://img.shields.io/badge/github_profile-open_🡥-informational?style=flat-square&logo=github&logoColor=white&color=3f3e3d) </a> <a href="https://www.linkedin.com/in/berto-dev/"> ![](https://img.shields.io/badge/Linkedin_profile-open_🡥-informational?style=flat-square&logo=linkedin&logoColor=white&color=3f3e3d) </a> -->
 
 <br>
  
